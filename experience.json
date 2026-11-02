@@ -39,7 +39,7 @@
       "Converted **Electron.js desktop app to a web app** with advanced browser features, using websockets and BroadcastListeners for seamless real-time communication and a desktop-like experience on the web which affected the work speed of customers by **50%** as there was no platform switch and multiple login.",
       "Migrated **Create React App (CRA) to Vite**, reducing development time by **2x** with faster HMR and improving build times by **4x** through Rollup implementation.",
       "Independently led the development of key features, including **Email and WhatsApp channels**, component refactoring for improved debuggability, and implementation of **Agent Monitoring and Barging** features, attracting **4 customers**.",
-      "Developed a **UI component library** across all the Apps using Storybook and Material UI, Integrated logging mechanism using LogRocket tool and setup unit and integration testing."
+      "Developed a **UI component library** across all the Apps using Storybook and Material UI, Integrated logging mechanism using LogRocket tool and setup unit and integration test cases pipeline across all the apps as an outcome bugs count and QA effort reduced by **40%**."
     ],
     "image": "./portfolio1.jpg",
     "link": "https://www.plivo.com",
