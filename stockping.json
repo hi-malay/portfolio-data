@@ -1,15 +1,1 @@
-[
-  {
-    "url": "https://instamart.in/item/M0FVC4UPKJ?share=true",
-    "platform": "instamart",
-    "pincode": "560100",
-    "chatId": "6245186317",
-    "id": "c31a762a-d3e2-494c-92d6-dbf18f75f1ce",
-    "createdAt": "2026-08-05T10:34:58.426Z",
-    "result": {
-      "status": "error",
-      "error": "page.waitForFunction: Timeout 20000ms exceeded. || url=https://instamart.in/item/M0FVC4UPKJ?share=true | title=\"Instamart\" | body=\"Something went wrong! Our best minds are on this, please refresh or come back later Try Again\"",
-      "checkedAt": "2026-08-11T12:01:12.048Z"
-    }
-  }
-]
+[]
